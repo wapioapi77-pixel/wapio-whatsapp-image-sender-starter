@@ -1,0 +1,7 @@
+{
+  "id": "test-image",
+  "to": "15550100100",
+  "consent": true,
+  "url": "https://example.com/product.jpg",
+  "caption": "Your requested product photo."
+}
